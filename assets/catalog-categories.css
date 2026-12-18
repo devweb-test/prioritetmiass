@@ -1,0 +1,24 @@
+/* Additional catalog categories reuse the approved tanker layout and theme. */
+.ac-category-nav { padding-top: .5rem; padding-bottom: .8rem; }
+.ac-category-nav h2 { height: auto; margin: 0 1rem .5rem; font-size: .65rem; }
+.ac-category-links { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .35rem .7rem; margin: 0 1rem; }
+.ac-category-links a { color: #a90000; font-size: .44rem; line-height: 1.5; text-decoration: none; border-bottom: 1px solid #d8c7b8; padding: .2rem 0; }
+.ac-category-links a:hover { color: #767676; }
+.ac-category-links a:focus-visible { outline: 2px solid #a90000; outline-offset: 4px; }
+.ac-hero.ac-hero-product { background-color: #f5f5f5; background-size: auto 95%; background-position: right center; }
+.ac-hero-product::before { background: linear-gradient(90deg,rgba(38,49,57,.95),rgba(38,49,57,.78) 44%,rgba(38,49,57,.1)); }
+.ac-page .ac-hero h1 { max-width: 22rem; }
+.ac-page .ac-empty { scroll-margin-top: 2rem; }
+@media (max-width:1259px) and (min-width:760px) {
+  .ac-category-nav { box-sizing: border-box; width: auto; margin-left: 7.5rem; margin-right: 1rem; padding-left: 0; }
+  .ac-category-links { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:759px) {
+  .ac-category-nav { box-sizing: border-box; width: auto; margin: 0 20px; padding-left: 0; padding-right: 0; }
+  .ac-category-nav h2 { margin: 0 0 16px; font-size: 24px; }
+  .ac-category-links { grid-template-columns: 1fr; gap: 12px; margin: 0; }
+  .ac-category-links a { font-size: 16px; padding: 8px 0; }
+  .ac-hero.ac-hero-product { background-size: auto 78%; background-position: center top; }
+  .ac-hero-product::before { background: linear-gradient(0deg,rgba(17,24,29,.92),rgba(17,24,29,.15)); }
+  .ac-page .ac-hero h1 { font-size: 29px; }
+}
