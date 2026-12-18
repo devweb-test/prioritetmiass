@@ -404,7 +404,13 @@
     "https://prioritetmiass.ru/wp-content/themes/prioritet/img/geotag.svg": "assets/geotag-563ae9baaefb.svg",
     "https://prioritetmiass.ru/wp-includes/js/mediaelement/mejs-controls.svg": "assets/mejs-controls-42c46e959b57.svg",
     "https://cdn.dashjs.org/latest/dash.all.min.js": "assets/dash-all-min-b2d933cf5378.js",
-    "https://code.jquery.com/ui/1.13.3/jquery-ui.min.js": "assets/jquery-ui-min-f3dd39f80361.js"
+    "https://code.jquery.com/ui/1.13.3/jquery-ui.min.js": "assets/jquery-ui-min-f3dd39f80361.js",
+    "https://prioritetmiass.ru/wp-content/uploads/2026/10/anr-reka2-kopiya-2.jpg": "assets/nasosno-rukavnye-kompleksy-hero-original.jpg",
+    "https://prioritetmiass.ru/wp-content/uploads/2025/05/kamaz-apt-5resh-min.png": "assets/poroshkovoe-tushenie-hero-original.png",
+    "https://prioritetmiass.ru/wp-content/uploads/2026/10/apt-90-100_min.png": "assets/pennoe-tushenie-hero-original.png",
+    "https://prioritetmiass.ru/wp-content/uploads/2019/09/aa-12-100-2-min.png": "assets/aerodromnye-pozharnye-avtomobili-hero-original.png",
+    "https://prioritetmiass.ru/wp-content/uploads/2023/02/atsl-60-50-18-min.png": "assets/acl-avtocisterny-hero-original.png",
+    "https://prioritetmiass.ru/wp-content/uploads/2024/08/auto_kamaz2-1.png": "assets/yomkostnaya-tekhnika-hero-original.png"
   },
   "failed": {
     "https://prioritetmiass.ru/wp-content/themes/prioritet/slick/fonts/slick.svg": "404 Client Error: Not Found for url: https://prioritetmiass.ru/wp-content/themes/prioritet/slick/fonts/slick.svg",
