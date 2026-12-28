@@ -2,6 +2,8 @@
   'use strict';
   const page = document.querySelector('.ac-page');
   if (!page) return;
+  const filters = page.querySelector('#ac-filter-controls');
+  if (!filters) return;
   const controls = Array.from(page.querySelectorAll('select[data-filter-attribute]'));
   const cards = Array.from(page.querySelectorAll('.ac-card'));
   const reset = page.querySelector('#ac-reset');
@@ -23,6 +25,6 @@
     controls.forEach(function (field) { field.value = ''; });
     render();
   });
-  page.querySelector('#ac-filter-controls').hidden = false;
+  filters.hidden = false;
   render();
 })();
